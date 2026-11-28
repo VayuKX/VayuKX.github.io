@@ -2,22 +2,14 @@
  
 ![Vayu Kaew-iam](./images/IMG_4685.jpg)
  
-> *"เขียนสิ่งเล็ก ๆ ให้ดี แล้วสิ่งใหญ่จะตามมาเอง"* ✨
- 
-![Location](https://img.shields.io/badge/📍_Location-Bangkok,_Thailand-blue?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Open_to_work-brightgreen?style=for-the-badge)
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+views&color=0e75b6&style=for-the-badge)v
- 
+> *"ทำให้เต็มที่"* ✨
+
 ---
  
 ## 🙋‍♂️ เกี่ยวกับฉัน
  
-- 💼 ตำแหน่ง: **[ใส่ตำแหน่งของคุณ เช่น Software Developer]**
-- 🔭 กำลังทำ: **[โปรเจกต์ที่กำลังทำอยู่]**
-- 🌱 กำลังเรียนรู้: **[เทคโนโลยีที่สนใจ]**
-- 🤝 สนใจร่วมงานเกี่ยวกับ: **[หัวข้อที่อยากร่วมมือ]**
-- 💬 ถามฉันได้เรื่อง: **[หัวข้อที่ถนัด]**
-- ⚡ Fun fact: **[เรื่องสนุก ๆ เกี่ยวกับตัวคุณ]**
+- 💼 University : **[Kasetsart University Sriracha]**
+- ⚡ branch: **[Computer Science]**
 ---
  
 ## 🛠️ Tech Stack
