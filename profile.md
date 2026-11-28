@@ -1,3 +1,3 @@
 # vayu kaewiam
 
-![vayu kaewiam](./image.png)
+![vayu kaewiam](./images/IMG_4685.jpg)
