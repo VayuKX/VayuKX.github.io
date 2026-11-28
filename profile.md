@@ -16,7 +16,7 @@
  
 ### Languages
  
-| ![Python](./images/logos/python.svg) | ![JavaScript](./images/logos/javascript.svg) | ![TypeScript](./images/logos/typescript.svg) | ![PL/SQL](./images/logos/oracle.svg) | ![SQL](./images/logos/postgresql.svg) |
+| ![Python](./images/logos/python.svg) | ![JavaScript](./images/logos/javascript.svg) | ![PL/SQL](./images/logos/oracle.svg) | ![SQL](./images/logos/postgresql.svg) |
 |:---:|:---:|:---:|:---:|:---:|
 | Python | JavaScript | TypeScript | PL/SQL | SQL |
  
