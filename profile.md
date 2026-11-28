@@ -17,7 +17,7 @@
 ### Languages
  
 | ![Python](./images/logos/python.svg) | ![JavaScript](./images/logos/javascript.svg) | ![PL/SQL](./images/logos/oracle.svg) | ![SQL](./images/logos/postgresql.svg) |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|
 | Python | JavaScript | PL/SQL | SQL |
  
 ### Frameworks & Tools
