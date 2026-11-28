@@ -3,7 +3,7 @@
 ![Vayu Kaew-iam](./images/IMG_4685.jpg)
  
 > *"ทำให้เต็มที่"* ✨
-
+ 
 ---
  
 ## 🙋‍♂️ เกี่ยวกับฉัน
@@ -15,20 +15,23 @@
 ## 🛠️ Tech Stack
  
 ### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+ 
+| ![Python](./images/logos/python.svg) | ![JavaScript](./images/logos/javascript.svg) | ![TypeScript](./images/logos/typescript.svg) | ![PL/SQL](./images/logos/oracle.svg) | ![SQL](./images/logos/postgresql.svg) |
+|:---:|:---:|:---:|:---:|:---:|
+| Python | JavaScript | TypeScript | PL/SQL | SQL |
  
 ### Frameworks & Tools
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-F80000?style=flat-square&logo=oracle&logoColor=white)
-
+ 
+| ![React](./images/logos/react.svg) | ![Node.js](./images/logos/nodedotjs.svg) | ![Git](./images/logos/git.svg) | ![Oracle APEX](./images/logos/oracle.svg) |
+|:---:|:---:|:---:|:---:|
+| React | Node.js | Git | Oracle APEX |
+ 
 ### Databases
-![Oracle Database](https://img.shields.io/badge/Oracle_Database-F80000?style=flat-square&logo=oracle&logoColor=white)
+ 
+| ![Oracle Database](./images/logos/oracle.svg) |
+|:---:|
+| Oracle Database |
+ 
 ---
  
 ## 🚀 โปรเจกต์เด่น
@@ -61,11 +64,10 @@
 - 💼 LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
 - 🐙 GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
 - 📘 Facebook: [facebook.com/your-profile](https://facebook.com/your-profile)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+| [![Email](./images/logos/gmail.svg)](mailto:your.email@example.com) | [![LinkedIn](./images/logos/linkedin.svg)](https://linkedin.com/in/your-profile) | [![GitHub](./images/logos/github.svg)](https://github.com/YOUR_GITHUB_USERNAME) |
+|:---:|:---:|:---:|
+| Email | LinkedIn | GitHub |
  
 ---
  
 *⭐ ถ้าชอบอะไรที่เห็น ฝากกดดาวให้ repo ด้วยนะ!*
- 
