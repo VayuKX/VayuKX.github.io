@@ -6,7 +6,7 @@
  
 ![Location](https://img.shields.io/badge/📍_Location-Bangkok,_Thailand-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Open_to_work-brightgreen?style=for-the-badge)
-![Profile Views](./images/IMG_4685)
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+views&color=0e75b6&style=for-the-badge)v
  
 ---
  
