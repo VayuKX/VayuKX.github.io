@@ -1,6 +1,6 @@
 # 👋 สวัสดี, ฉันคือ Vayu Kaew-iam
  
-![Vayu Kaew-iam](./images/IMG_4685.jpg)
+![Vayu Kaew-iam](./images/IMG_4685.jpg){: width="250" style="border-radius: 50%;"}
  
 > *"เขียนสิ่งเล็ก ๆ ให้ดี แล้วสิ่งใหญ่จะตามมาเอง"* ✨
  
