@@ -1,7 +1,3 @@
----
-layout: default
-title: Vayu Kaew-iam
----
 
 # 👋 สวัสดี, ฉันคือ Vayu Kaew-iam
 
