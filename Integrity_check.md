@@ -2,4 +2,4 @@
 
 ## Integrity Checking in Linux
 
-![Integrity Checking in Linux](images/Integrity_Vayu.png)
+![Integrity Checking in Linux](images/Integrity Vayu.png)
