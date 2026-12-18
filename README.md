@@ -10,3 +10,6 @@
 - อธิบายความหมายคำศัพท์จาก CompTIA 1 คำ
 
 ลิงก์ส่งงาน -> [Policy](https://vayukx.github.io/Encoding)
+
+### 3. Integrity Checking in linux
+ลิงก์ส่งงาน -> [Policy](https://vayukx.github.io/Integrity_check)
