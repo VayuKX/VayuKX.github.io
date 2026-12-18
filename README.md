@@ -9,7 +9,7 @@
 ### 2. Computer Security Day
 - อธิบายความหมายคำศัพท์จาก CompTIA 1 คำ
 
-ลิงก์ส่งงาน -> [Policy](https://vayukx.github.io/Encoding)
+ลิงก์ส่งงาน -> [Encoding](https://vayukx.github.io/Encoding)
 
 ### 3. Integrity Checking in linux
 ลิงก์ส่งงาน -> [Integrity](https://vayukx.github.io/Integrity_check)
