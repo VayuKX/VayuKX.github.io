@@ -95,9 +95,3 @@ New-NetFirewallRule -DisplayName "WSL SSH Lab 2222" -Direction Inbound -Action A
 *(พื้นที่สำหรับแทรกรูปภาพ: ผลลัพธ์คำสั่ง `who -u` ที่แสดงผู้ใช้ครบทั้ง 4 คน)*
 
 ---
-
-## 6. สรุปผล
-
-การปฏิบัติการเสร็จสมบูรณ์ ผู้ใช้ทั้ง 4 บัญชี (`watsapol`, `keerati`, `vayu`, `sirawit`) สามารถเชื่อมต่อเข้ามายังเซิร์ฟเวอร์ Ubuntu 22.04 (WSL2) พร้อมกันได้อย่างถูกต้อง โดยระบบแยกเซสชัน (`pts/1` ถึง `pts/4`) Process ID (PID) และระบุ IP ต้นทางของแต่ละเครื่องได้อย่างชัดเจน
-รายงานผลการปฏ-บ-ต-การ-let-s-collab-multi-user-ssh.md
-6 KB
