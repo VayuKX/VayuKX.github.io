@@ -95,3 +95,11 @@ New-NetFirewallRule -DisplayName "WSL SSH Lab 2222" -Direction Inbound -Action A
 *(พื้นที่สำหรับแทรกรูปภาพ: ผลลัพธ์คำสั่ง `who -u` ที่แสดงผู้ใช้ครบทั้ง 4 คน)*
 
 ---
+## รายชื่อสมาชิกในกลุ่ม pok 9
+
+| No | Fullname | Student ID | Github Page |
+| --- | --- | --- | --- |
+| 1 | นายวัศพล ปิ่นเกริกกริช | 6630200527 | [Lets-collab](https://watsapol-pinkrekkrij-art.github.io/Lets-collab)|
+| 2 | นายวายุ แก้วเอี่ยม | 6630200543 | [Lets-collab](https://VayuKX.github.io/Lets-collab)|
+| 3 | นายกีรติ สำเริง | 6630200063 | [Lets-collab](https://ppruckkkk.github.io/Lets-collab) |
+| 4 | นายสิรวิชญ์ ตาทิพย์ | 6630200632 | [Lets-collab](https://Sirawit17766.github.io/Lets-collab) |
