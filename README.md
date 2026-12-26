@@ -16,3 +16,10 @@
 
 ### 4. Integrity Checking in linux
 ลิงก์ส่งงาน -> [Integrity](https://vayukx.github.io/Integrity_check)
+
+### 5. Security Controls
+
+5.1 CCTV ลิงก์ส่งงาน -> [CCTV](https://vayukx.github.io/CCTV)
+
+
+5.2 Antivirus ลิงก์ส่งงาน -> [Antivirus](https://vayukx.github.io/Antivirus)
