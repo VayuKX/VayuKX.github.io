@@ -73,11 +73,13 @@ New-NetFirewallRule -DisplayName "WSL SSH Lab 2222" -Direction Inbound -Action A
 
 * **Termius:** Address `192.168.1.146`, Port `2222`
   ![Termius](./images/termius_vayu.jpg)
-* **PowerShell:** `ssh <username>@192.168.1.146 -p 2222`
+* **PowerShell:** `ssh sirawit@192.168.1.146 -p 2222`
   ![Powershell](./images/powershell_peem.jpg)
-* **PuTTY:** Host Name `192.168.1.146`, Port `2222`, Connection type `SSH` (หรือผ่าน CLI: `putty.exe -ssh <username>@192.168.1.146 -P 2222`)
+* **PuTTY:** Host Name `192.168.1.146`, Port `2222`, Connection type `SSH` (หรือผ่าน CLI: `putty.exe -ssh keerati@192.168.1.146 -P 2222`)
   ![putty](./images/putty.jpg)
   ![putty](./images/putty_cs.jpg)
+* **Command Prompt:** `ssh watsapol@192.168.1.146 -p 2222`
+  ![cmd](./images/server.jpg)
 
 ---
 
