@@ -99,13 +99,7 @@ New-NetFirewallRule -DisplayName "WSL SSH Lab 2222" -Direction Inbound -Action A
 
 ### ผลลัพธ์จาก Terminal จริง
 
-```text
-watsapol@LAPTOP-EINIUMH4:/mnt/c/Users/Acer$ who -u
-watsapol pts/1        2026-12-26 16:59 00:14         540
-keerati  pts/2        2026-12-26 17:13   .          1734 (192.168.1.104)
-vayu     pts/3        2026-12-26 17:12 00:01        1677 (192.168.1.172)
-sirawit  pts/4        2026-12-26 17:13   .          1801 (192.168.1.175)
-```
+![who](./images/who.jpg)
 
 *(พื้นที่สำหรับแทรกรูปภาพ: ผลลัพธ์คำสั่ง `who -u` ที่แสดงผู้ใช้ครบทั้ง 4 คน)*
 
